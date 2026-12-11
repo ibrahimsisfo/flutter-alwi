@@ -32,7 +32,7 @@ jobs:
         run: flutter pub get
 
       - name: Build Flutter Web
-        run: flutter build web --release --base-href /miawmiaw/
+        run: flutter build web --release --base-href /flutter-alwi/
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
